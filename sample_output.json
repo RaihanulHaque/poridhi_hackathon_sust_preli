@@ -1,0 +1,18 @@
+{
+  "ticket_id": "TKT-001",
+  "relevant_transaction_id": "TXN-9101",
+  "evidence_verdict": "consistent",
+  "case_type": "wrong_transfer",
+  "severity": "high",
+  "department": "dispute_resolution",
+  "agent_summary": "Customer complaint appears related to transfer transaction TXN-9101 for 5000 BDT with status completed. Evidence verdict: consistent.",
+  "recommended_next_action": "Route to dispute_resolution and verify the case details against internal records before taking action.",
+  "customer_reply": "We have noted your concern about transaction TXN-9101. Our support team will review the transaction details and take the next step through official channels. Any eligible amount will be handled according to policy.",
+  "human_review_required": true,
+  "confidence": 0.86,
+  "reason_codes": [
+    "wrong_transfer_signal",
+    "strong_transaction_match",
+    "completed_transfer_found"
+  ]
+}
